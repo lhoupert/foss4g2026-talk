@@ -9,7 +9,7 @@
     "export:pptx": "slidev export --format pptx --output foss4g-2026-talk.pptx"
   },
   "dependencies": {
-    "@slidev/cli": "52.15.2",
+    "@slidev/cli": "53.5.0",
     "@slidev/theme-default": "latest",
     "@slidev/theme-seriph": "latest",
     "slidev-addon-qrcode": "^1.0.2",
