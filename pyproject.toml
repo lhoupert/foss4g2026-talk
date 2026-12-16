@@ -7,7 +7,7 @@ requires-python = ">=3.12"
 # generators reproduces them byte-for-byte. `cairosvg` (recap GIF) also needs the system `cairo`
 # library; the recap is committed, so cairosvg is only needed to regenerate it.
 dependencies = [
-    "pillow==12.2.0",
+    "pillow==13.0.0",
     "qrcode[pil]==8.2",
     "cairosvg>=2.7",
     "pytest>=8",
